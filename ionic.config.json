@@ -1,0 +1,7 @@
+{
+  "name": "API2025PROYEC",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
